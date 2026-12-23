@@ -71,3 +71,5 @@ La publicación de una nueva versión se realiza desde Developer. Después de un
 Abre un [Issue](https://github.com/LeandrixMC/VEXORA/issues) e incluye la versión de VEXORA, tu versión de Windows, los pasos para reproducir el problema y el texto del error.
 
 **No adjuntes contraseñas, tokens de GitHub, partidas guardadas ni archivos privados.**
+
+**ADVERTENCIA** Este launcher sigue en desarrollo por lo que puede haber fallas y errores al momento de conectar con los servidores... puede dejar su feedback y le responderemos lo más pronto posible
