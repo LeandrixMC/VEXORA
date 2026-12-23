@@ -1,6 +1,5 @@
 # VEXORA
 VEXORA Multiplayer Launcher
-# VEXORA
 
 Launcher comunitario para VODKA, con copias de seguridad y acceso a salas de VEXORA.
 
